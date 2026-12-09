@@ -1,0 +1,42 @@
+:root{color-scheme:light;--ink:#17323a;--muted:#455f66;--canvas:#f3f7f6;--brand:#006758;--line:#d6e3e0;--paper:#fff;--radius:1rem}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.6 system-ui,sans-serif}header{background:#122e34;color:white}.bar,main,footer{max-width:1060px;margin:auto;padding:1rem 1.4rem}.bar,.brand,nav{display:flex;align-items:center;gap:1rem}.bar{justify-content:space-between}.brand{font-size:1.2rem;font-weight:800}.brand b{display:grid;place-items:center;background:#c9f4df;color:#123b32;width:2.3rem;height:2.3rem;border-radius:.7rem;font-size:.95rem}header a{color:white;text-decoration:none}a{color:var(--brand);font-weight:700;text-underline-offset:.2em}a:hover{text-decoration:underline}.who{color:#c2d9d4;font-size:.85rem}.intro{padding:1.35rem 0}.intro p:last-child{margin:0;color:var(--muted)}h1,h2,p{margin-top:0}h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.05;letter-spacing:-.045em;margin-bottom:.8rem;overflow-wrap:anywhere}h2{font-size:1.2rem;line-height:1.3;margin-bottom:1rem}.eyebrow,.meta{font-size:.85rem;color:var(--muted)}.eyebrow{font-weight:800;letter-spacing:.13em;margin-bottom:.55rem}.stats,.layout{display:grid;gap:1rem;margin-bottom:1rem}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}.layout>:only-child{grid-column:1/-1}.stat,.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 8px 24px #21464408}.stat strong,.stat span{display:block}.stat strong{font-size:1.6rem;line-height:1.2}.stat span{color:var(--muted);font-size:.9rem}.tickets,.timeline{list-style:none;padding:0;margin:0}.tickets li,.timeline li{border-top:1px solid var(--line);padding:.8rem 0}.tickets li{display:flex;align-items:center;justify-content:space-between;gap:.6rem}.tickets a,.tickets .meta,.timeline .meta{display:block;overflow-wrap:anywhere}.badge{display:inline-block;white-space:nowrap;background:#daeaf8;color:#153e60;border-radius:2rem;padding:.23rem .6rem;font-size:.77rem;font-weight:750}.badge.in-progress{background:#fff0c2;color:#684800}.badge.resolved{background:#d8f1df;color:#1d5935}.stack{display:grid;gap:.8rem}.stack label{display:grid;gap:.22rem;font-weight:650}input,select,textarea,button{font:inherit;border-radius:.5rem}input,select,textarea{width:100%;padding:.62rem .68rem;border:1px solid #8da6a3;background:white;color:var(--ink)}button{border:0;padding:.64rem 1rem;background:var(--brand);color:white;font-weight:750;cursor:pointer;justify-self:start}.quiet{background:#274950;padding:.4rem .72rem}.login{max-width:460px;margin-inline:auto}.error{background:#ffece5;color:#861d0a;padding:.65rem;border-radius:.5rem}.details{white-space:pre-wrap;overflow-wrap:anywhere}.empty,footer{color:var(--muted)}:focus-visible{outline:3px solid #8b5bdf;outline-offset:3px}@media(max-width:660px){.layout{grid-template-columns:minmax(0,1fr)}.bar,main,footer{padding-inline:.85rem}.stat,.card{padding:.85rem}.bar,nav{gap:.62rem}.who{display:none}}
+/* Interface details shared across the tenant and staff views. */
+:root{--ink:#152e30;--muted:#486264;--canvas:#edf4f1;--line:#d8e4df;--brand:#076350}
+html{scrollbar-gutter:stable}
+header{background:#102e2e}
+.bar{min-height:4.3rem}
+.brand{gap:.62rem;line-height:1.05}
+.brand small{display:block;margin-top:.35rem;color:#baeadc;letter-spacing:.11em;font-size:.53rem;font-weight:700}
+.skip{position:absolute;left:1rem;top:.5rem;z-index:1;transform:translateY(-200%);background:#fff;padding:.55rem .8rem;border-radius:.4rem}
+.skip:focus{transform:translateY(0)}
+main:focus{outline:none}
+.intro{padding:2.25rem 0 1.45rem}
+.stats{margin-bottom:1.2rem}
+.stat{border-top:2px solid #b5d8cb}
+.stat-head{display:flex;align-items:center;gap:.5rem;margin-bottom:.65rem;font-size:.9rem}
+.dot{height:.55rem;width:.55rem;background:#3887a6;border-radius:50%;flex:none}
+.dot.in-progress{background:#ac710d}
+.dot.resolved{background:#08875f}
+.stat strong{font-size:clamp(1.45rem,4vw,2.15rem);letter-spacing:-.05em}
+.stat span:last-child,.subtle{font-size:.82rem;color:var(--muted)}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.55rem}
+.section-head h2{margin:0}
+.result-count{font-size:.78rem;font-weight:750;background:#e4f0eb;border-radius:2rem;padding:.05rem .52rem}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.95rem}
+.filters a{color:#355654;background:#edf4f1;border:1px solid transparent;border-radius:.45rem;padding:.32rem .55rem;text-decoration:none;font-size:.78rem}
+.filters a:hover{border-color:#b1cbc1}
+.filters a[aria-current=true]{color:#fff;background:#076350}
+.tickets a{font-size:1.02rem}
+.tickets a:hover{color:#003c32}
+.badge::before{content:"";display:inline-block;width:.35rem;height:.35rem;margin-right:.38rem;background:currentColor;border-radius:50%;vertical-align:.08em}
+footer{display:flex;justify-content:space-between;gap:.6rem;padding-top:.8rem;font-size:.8rem}
+footer span:first-child{font-weight:750}
+.entry{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1.1rem;margin-top:2rem;align-items:stretch}
+.entry .login{max-width:none;width:100%}
+.entry .intro{padding:clamp(1.45rem,5vw,3rem);border-radius:var(--radius);background:radial-gradient(ellipse at 106% -18%,#197965 0%,transparent 64%),linear-gradient(135deg,#102e2e,#123d34);color:#fff}
+.entry .intro h1{max-width:13ch}
+.entry .intro p{color:#caeadf}
+.entry .card{display:flex;flex-direction:column;justify-content:center;padding:clamp(1.35rem,4vw,2.15rem)}
+.entry-steps{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.7rem}
+.entry-steps span{border:1px solid #75baab;color:#ecfff7;font-size:.75rem;font-weight:700;border-radius:2rem;padding:.24rem .65rem}
+@media(max-width:660px){html{scrollbar-gutter:auto}.entry{grid-template-columns:minmax(0,1fr);margin-top:.55rem}.intro{padding:1.25rem 0 1rem}.stat span:last-child{line-height:1.25}.stats{gap:.5rem}.stat{padding:.6rem}.stat-head{font-size:.75rem;gap:.32rem}.bar{min-height:3.8rem}.tickets .meta{font-size:.74rem}}
