@@ -7,6 +7,10 @@ A maintenance portal where tenants report a problem and staff take it from submi
 
 [Run locally](#run-locally) · [Walkthrough](#walkthrough) · [Tests](#tests)
 
+![FixTrack tenant dashboard with the request queue and status cards. All records shown are fictional.](docs/demo-screenshot.jpg)
+
+*FixTrack tenant dashboard with the request queue and status cards. All records shown are fictional.*
+
 ```mermaid
 flowchart LR
   Tenant[Tenant: submit and track] --> Portal[FixTrack portal]
